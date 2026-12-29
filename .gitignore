@@ -1,0 +1,11 @@
+# Reports and results contain personal data: do not publish.
+pdfs/*
+!pdfs/.gitkeep
+output/
+*.pdf
+*.xlsx
+
+__pycache__/
+.venv/
+venv/
+.DS_Store
