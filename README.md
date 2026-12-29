@@ -118,3 +118,12 @@ They are filled in through repeated runs, until all possible responses are cover
 ## Personal data
 
 Reports, file names and results contain teachers' names. `.gitignore` excludes `pdfs/`, `output/`, and PDF and Excel files. Do not force-add them to Git, and anonymize the data before sharing it.
+
+## License
+
+The code is released under the [MIT License](LICENSE).
+
+- The text fragments in `feedback_match/` are quoted from SELFIEforTEACHERS reports. They belong to their respective rights holders and are not covered by the MIT License.
+- Dependencies keep their own licenses. In particular, PyMuPDF is available under AGPL-3.0 or a commercial license, which matters if you distribute an application that bundles it.
+
+This is an independent project, not affiliated with or endorsed by SELFIEforTEACHERS or the European Commission.
